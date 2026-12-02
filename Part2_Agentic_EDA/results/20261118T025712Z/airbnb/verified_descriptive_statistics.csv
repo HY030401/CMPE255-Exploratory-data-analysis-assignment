@@ -1,0 +1,12 @@
+stat,price,minimum_nights,room_type,neighbourhood_group
+count,48895.0,48895.0,48895,48895
+unique,,,3,5
+top,,,Entire home/apt,Manhattan
+freq,,,25409,21661
+mean,152.7206871868289,7.029962163820431,,
+std,240.15416974718758,20.51054953317987,,
+min,0.0,1.0,,
+25%,69.0,1.0,,
+50%,106.0,3.0,,
+75%,175.0,5.0,,
+max,10000.0,1250.0,,

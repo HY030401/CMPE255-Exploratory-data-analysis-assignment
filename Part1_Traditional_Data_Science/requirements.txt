@@ -1,0 +1,14 @@
+# Target Python 3.12. AutoViML 0.2.2 pins SciPy and limits NumPy/scikit-learn.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.11.4
+scikit-learn==1.5.2
+matplotlib==3.9.4
+seaborn==0.13.2
+imbalanced-learn==0.12.4
+shap==0.46.0
+setuptools==80.9.0
+xgboost==1.6.2
+autoviml==0.2.2
+jupyter==1.1.1
+ipykernel==7.4.0

@@ -1,0 +1,11 @@
+# Versions resolved for the isolated Windows preflight.
+ai-data-science-team==0.0.0.9017
+langchain-ollama==1.1.0
+langchain-core==1.8.2
+langgraph==1.2.22
+ollama==0.6.3
+plotly==7.1.0
+pandas==3.1.1
+psutil==7.2.2
+ipython==9.18.1
+missingno==0.5.2
